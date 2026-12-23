@@ -2,19 +2,21 @@
 
 > Automatically generated from GitHub search results across public repositories. Times use Asia/Shanghai (UTC+8).
 
-**500 entries** · 449 commits · 25 pull requests · 26 issues · newest first · maximum 500
+**500 entries** · 448 commits · 26 pull requests · 26 issues · newest first · maximum 500
 
 | Time | Type | Repository | Activity |
 | --- | --- | --- | --- |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：作业、灾备、升级和跨域检查](https://github.com/fucusx/folio-ferry/issues/9) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：迁移、重建与修复](https://github.com/fucusx/folio-ferry/issues/8) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：配置和模型运行](https://github.com/fucusx/folio-ferry/issues/7) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：私人记忆](https://github.com/fucusx/folio-ferry/issues/6) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：检索、证据与派生知识](https://github.com/fucusx/folio-ferry/issues/5) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：宿主授权与 MCP](https://github.com/fucusx/folio-ferry/issues/4) |
-| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：目录、上传与导入](https://github.com/fucusx/folio-ferry/issues/3) |
-| 2026-12-23 11:07 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：全系统状态契约与验收矩阵](https://github.com/fucusx/folio-ferry/issues/2) |
-| 2026-12-23 10:34 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：定义草稿、发布、全文证据与撤下的状态契约](https://github.com/fucusx/folio-ferry/issues/1) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：作业、灾备、升级和跨域检查](https://github.com/fucusx/folio-ferry/issues/9) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：迁移、重建与修复](https://github.com/fucusx/folio-ferry/issues/8) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：配置和模型运行](https://github.com/fucusx/folio-ferry/issues/7) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：私人记忆](https://github.com/fucusx/folio-ferry/issues/6) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：检索、证据与派生知识](https://github.com/fucusx/folio-ferry/issues/5) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：宿主授权与 MCP](https://github.com/fucusx/folio-ferry/issues/4) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：目录、上传与导入](https://github.com/fucusx/folio-ferry/issues/3) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：全系统状态契约与验收矩阵](https://github.com/fucusx/folio-ferry/issues/2) |
+| 2026-12-23 21:36 | `ISSUE CLOSED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：定义草稿、发布、全文证据与撤下的状态契约](https://github.com/fucusx/folio-ferry/issues/1) |
+| 2026-12-23 21:36 | `COMMIT` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [chore: establish the knowledge runtime specification baseline (#10)](https://github.com/fucusx/folio-ferry/commit/96f1419405c742e3ad089ab3f8d2b166ff5b257c06f5597b3e4f6dfb3671cc73) |
+| 2026-12-23 21:36 | `PR MERGED` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [建立知识运行时的 TLA+ 规格基线](https://github.com/fucusx/folio-ferry/pull/10) |
 | 2026-12-23 09:27 | `COMMIT` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [Initial commit](https://github.com/fucusx/folio-ferry/commit/dd9eb70097f2bffaa34463758f8d797d3e5c661eb28e4c33927c1c3e4030cb0a) |
 | 2026-10-20 12:12 | `ISSUE CLOSED` | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | [\[Feature\] Make the main process authoritative for port forwarding runtime state](https://github.com/binaricat/Netcatty/issues/2288) |
 | 2026-08-03 13:23 | `PR MERGED` | [ryan-wong-coder/trustdb](https://github.com/ryan-wong-coder/trustdb) | [fix(verify): support client key rotation in offline verification](https://github.com/ryan-wong-coder/trustdb/pull/1) |
@@ -504,7 +506,5 @@
 | 2026-07-17 19:47 | `COMMIT` | [wukongtime/Netcatty-backup](https://github.com/wukongtime/Netcatty-backup) | [fix(plugins): cap manifest reads before loading](https://github.com/wukongtime/Netcatty-backup/commit/3120045cba67785428fdbc7613d30d87725ef94b) |
 | 2026-07-17 19:47 | `COMMIT` | [DrOlu/Sensor](https://github.com/DrOlu/Sensor) | [fix(plugins): cap manifest reads before loading](https://github.com/DrOlu/Sensor/commit/3120045cba67785428fdbc7613d30d87725ef94b) |
 | 2026-07-17 19:46 | `COMMIT` | [StartHex/netcatty-ci](https://github.com/StartHex/netcatty-ci) | [fix(plugins): keep stdio framing linear](https://github.com/StartHex/netcatty-ci/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
-| 2026-07-17 19:46 | `COMMIT` | [szeiyou/Netcatty](https://github.com/szeiyou/Netcatty) | [fix(plugins): keep stdio framing linear](https://github.com/szeiyou/Netcatty/commit/0d53118c65032dced8c9cafadb7654f7ea283c16) |
-| 2026-07-17 19:46 | `COMMIT` | [gjh303987897/NetDog](https://github.com/gjh303987897/NetDog) | [fix(plugins): keep stdio framing linear](https://github.com/gjh303987897/NetDog/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
 
-_Latest indexed activity: 2026-12-23 03:09 UTC · checked automatically every 10 minutes_
+_Latest indexed activity: 2026-12-23 13:36 UTC · checked automatically every 10 minutes_
