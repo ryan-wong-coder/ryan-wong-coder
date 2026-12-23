@@ -2,10 +2,20 @@
 
 > Automatically generated from GitHub search results across public repositories. Times use Asia/Shanghai (UTC+8).
 
-**500 entries** · 458 commits · 25 pull requests · 17 issues · newest first · maximum 500
+**500 entries** · 449 commits · 25 pull requests · 26 issues · newest first · maximum 500
 
 | Time | Type | Repository | Activity |
 | --- | --- | --- | --- |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：作业、灾备、升级和跨域检查](https://github.com/fucusx/folio-ferry/issues/9) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：迁移、重建与修复](https://github.com/fucusx/folio-ferry/issues/8) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：配置和模型运行](https://github.com/fucusx/folio-ferry/issues/7) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：私人记忆](https://github.com/fucusx/folio-ferry/issues/6) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：检索、证据与派生知识](https://github.com/fucusx/folio-ferry/issues/5) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：宿主授权与 MCP](https://github.com/fucusx/folio-ferry/issues/4) |
+| 2026-12-23 11:09 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：目录、上传与导入](https://github.com/fucusx/folio-ferry/issues/3) |
+| 2026-12-23 11:07 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：全系统状态契约与验收矩阵](https://github.com/fucusx/folio-ferry/issues/2) |
+| 2026-12-23 10:34 | `ISSUE OPEN` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [TLA+：定义草稿、发布、全文证据与撤下的状态契约](https://github.com/fucusx/folio-ferry/issues/1) |
+| 2026-12-23 09:27 | `COMMIT` | [fucusx/folio-ferry](https://github.com/fucusx/folio-ferry) | [Initial commit](https://github.com/fucusx/folio-ferry/commit/dd9eb70097f2bffaa34463758f8d797d3e5c661eb28e4c33927c1c3e4030cb0a) |
 | 2026-10-20 12:12 | `ISSUE CLOSED` | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | [\[Feature\] Make the main process authoritative for port forwarding runtime state](https://github.com/binaricat/Netcatty/issues/2288) |
 | 2026-08-03 13:23 | `PR MERGED` | [ryan-wong-coder/trustdb](https://github.com/ryan-wong-coder/trustdb) | [fix(verify): support client key rotation in offline verification](https://github.com/ryan-wong-coder/trustdb/pull/1) |
 | 2026-07-28 18:01 | `ISSUE OPEN` | [SoarCollab/RecordPlatform](https://github.com/SoarCollab/RecordPlatform) | [\[合作邀请\] 探索使用 TrustDB 构建高性能、可离线验证的存证链路](https://github.com/SoarCollab/RecordPlatform/issues/323) |
@@ -496,15 +506,5 @@
 | 2026-07-17 19:46 | `COMMIT` | [StartHex/netcatty-ci](https://github.com/StartHex/netcatty-ci) | [fix(plugins): keep stdio framing linear](https://github.com/StartHex/netcatty-ci/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
 | 2026-07-17 19:46 | `COMMIT` | [szeiyou/Netcatty](https://github.com/szeiyou/Netcatty) | [fix(plugins): keep stdio framing linear](https://github.com/szeiyou/Netcatty/commit/0d53118c65032dced8c9cafadb7654f7ea283c16) |
 | 2026-07-17 19:46 | `COMMIT` | [gjh303987897/NetDog](https://github.com/gjh303987897/NetDog) | [fix(plugins): keep stdio framing linear](https://github.com/gjh303987897/NetDog/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
-| 2026-07-17 19:46 | `COMMIT` | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | [fix(plugins): keep stdio framing linear](https://github.com/binaricat/Netcatty/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
-| 2026-07-17 19:46 | `COMMIT` | [wukongtime/Netcatty-backup](https://github.com/wukongtime/Netcatty-backup) | [fix(plugins): keep stdio framing linear](https://github.com/wukongtime/Netcatty-backup/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
-| 2026-07-17 19:46 | `COMMIT` | [DrOlu/Sensor](https://github.com/DrOlu/Sensor) | [fix(plugins): keep stdio framing linear](https://github.com/DrOlu/Sensor/commit/5c1d8e4f41c2b70bf4f37c749f3d3ff40e1a4445) |
-| 2026-07-17 19:26 | `COMMIT` | [StartHex/netcatty-ci](https://github.com/StartHex/netcatty-ci) | [fix(plugins): bound protocol JSON complexity](https://github.com/StartHex/netcatty-ci/commit/e9a3ab593660d155a04a51cdf6d813432d86e1a9) |
-| 2026-07-17 19:26 | `COMMIT` | [szeiyou/Netcatty](https://github.com/szeiyou/Netcatty) | [fix(plugins): bound protocol JSON complexity](https://github.com/szeiyou/Netcatty/commit/bd00d35dae163a82c39b828304bd352a0891e9c8) |
-| 2026-07-17 19:26 | `COMMIT` | [gjh303987897/NetDog](https://github.com/gjh303987897/NetDog) | [fix(plugins): bound protocol JSON complexity](https://github.com/gjh303987897/NetDog/commit/e9a3ab593660d155a04a51cdf6d813432d86e1a9) |
-| 2026-07-17 19:26 | `COMMIT` | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | [fix(plugins): bound protocol JSON complexity](https://github.com/binaricat/Netcatty/commit/e9a3ab593660d155a04a51cdf6d813432d86e1a9) |
-| 2026-07-17 19:26 | `COMMIT` | [wukongtime/Netcatty-backup](https://github.com/wukongtime/Netcatty-backup) | [fix(plugins): bound protocol JSON complexity](https://github.com/wukongtime/Netcatty-backup/commit/e9a3ab593660d155a04a51cdf6d813432d86e1a9) |
-| 2026-07-17 19:26 | `COMMIT` | [DrOlu/Sensor](https://github.com/DrOlu/Sensor) | [fix(plugins): bound protocol JSON complexity](https://github.com/DrOlu/Sensor/commit/e9a3ab593660d155a04a51cdf6d813432d86e1a9) |
-| 2026-07-17 19:05 | `COMMIT` | [StartHex/netcatty-ci](https://github.com/StartHex/netcatty-ci) | [fix(plugins): harden package archive identity](https://github.com/StartHex/netcatty-ci/commit/7d0a3100787804459f8af612a22c26049d518d07) |
 
-_Latest indexed activity: 2026-10-20 04:12 UTC · checked automatically every 10 minutes_
+_Latest indexed activity: 2026-12-23 03:09 UTC · checked automatically every 10 minutes_

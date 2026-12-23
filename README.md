@@ -21,7 +21,33 @@ models into reliable products — from wire format and SDK to desktop interface.
 ## `01 // RECENT WORK STREAM`
 
 <!-- ACTIVITY_FEED:START -->
-> No recent public activity found.
+<a href="https://github.com/fucusx/folio-ferry/issues/9">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-9-7f1ef5bf0c-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-9-7f1ef5bf0c-light.svg" />
+    <img alt="ISSUE OPENED: TLA+：作业、灾备、升级和跨域检查" src="./assets/activity-cards/issue-fucusx-folio-ferry-9-7f1ef5bf0c-light.svg" width="100%" />
+  </picture>
+</a>
+<br />
+
+<a href="https://github.com/fucusx/folio-ferry/issues/8">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-8-ddf064f925-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-8-ddf064f925-light.svg" />
+    <img alt="ISSUE OPENED: TLA+：迁移、重建与修复" src="./assets/activity-cards/issue-fucusx-folio-ferry-8-ddf064f925-light.svg" width="100%" />
+  </picture>
+</a>
+<br />
+
+<a href="https://github.com/fucusx/folio-ferry/issues/7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-7-1adfbc1b71-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-cards/issue-fucusx-folio-ferry-7-1adfbc1b71-light.svg" />
+    <img alt="ISSUE OPENED: TLA+：配置和模型运行" src="./assets/activity-cards/issue-fucusx-folio-ferry-7-1adfbc1b71-light.svg" width="100%" />
+  </picture>
+</a>
+<br />
+
 
 <p align="center"><sub>Public activity · newest first · refreshed every six hours</sub><br />
   <a href="./RECENT_ACTIVITY.md">Open the complete activity log →</a>
