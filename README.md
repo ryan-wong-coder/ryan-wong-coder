@@ -66,6 +66,15 @@ models into reliable products — from wire format and SDK to desktop interface.
 </a>
 <br />
 
+<a href="https://github.com/fucusx/folio-ferry/commit/f983ab580d28907b3368c37d780ae5910dfcbc44a445afa8cb947f7c334a0320">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-cards/commit-fucusx-folio-ferry-f983ab5-7650437938-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-cards/commit-fucusx-folio-ferry-f983ab5-7650437938-light.svg" />
+    <img alt="COMMIT: ci: check out SHA-256 repositories for TLC" src="./assets/activity-cards/commit-fucusx-folio-ferry-f983ab5-7650437938-light.svg" width="100%" />
+  </picture>
+</a>
+<br />
+
 
 <p align="center"><sub>Public activity · newest first · refreshed every six hours</sub><br />
   <a href="./RECENT_ACTIVITY.md">Open the complete activity log →</a>
