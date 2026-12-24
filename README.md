@@ -57,6 +57,15 @@ models into reliable products — from wire format and SDK to desktop interface.
 </a>
 <br />
 
+<a href="https://github.com/fucusx/folio-ferry/commit/20120e915a7fd1553562b154d4ecbabbf499f5cacf5e9b69224c19f9cc2fd266">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-cards/commit-fucusx-folio-ferry-20120e9-40ff0e8949-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-cards/commit-fucusx-folio-ferry-20120e9-40ff0e8949-light.svg" />
+    <img alt="COMMIT: fix(specs): close gaps found in independent TLA+ review" src="./assets/activity-cards/commit-fucusx-folio-ferry-20120e9-40ff0e8949-light.svg" width="100%" />
+  </picture>
+</a>
+<br />
+
 
 <p align="center"><sub>Public activity · newest first · refreshed every six hours</sub><br />
   <a href="./RECENT_ACTIVITY.md">Open the complete activity log →</a>
